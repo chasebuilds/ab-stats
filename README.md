@@ -311,6 +311,7 @@ CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14.
 - [cohort-lab](https://github.com/chasebuilds/cohort-lab): cohort retention analysis
 - [survey-stats](https://github.com/chasebuilds/survey-stats): survey cleaning and weighted crosstabs
 - [churn-lab](https://github.com/chasebuilds/churn-lab): churn scoring with from-scratch models, calibration and leakage checks
+- [price-elastic](https://github.com/chasebuilds/price-elastic): price elasticity, promo lift and markdown planning
 
 ## License
 
