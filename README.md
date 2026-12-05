@@ -306,6 +306,11 @@ pytest -q          # 77 tests; the scipy comparisons are skipped if scipy is not
 
 CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14.
 
+## Related projects
+
+- [cohort-lab](https://github.com/chasebuilds/cohort-lab): cohort retention analysis
+- [survey-stats](https://github.com/chasebuilds/survey-stats): survey cleaning and weighted crosstabs
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
